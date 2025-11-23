@@ -21,7 +21,7 @@ function verificarChute() {
 
     if (chute == numeroSecreto) {
         exibirTextoNaTela('h1', 'acertou!');
-        let palavraTentativas = tentativas == 1 ? 'tentativas' : 'tentativa';
+        let palavraTentativas = tentativas == 1 ? 'tentativa' : 'tentativas';
         let mensagemTentativas = `você descobriu o número secreto com ${tentativas} ${palavraTentativas}!`;
         exibirTextoNaTela('p', mensagemTentativas);
         document.getElementById('reiniciar').removeAttribute('disabled');
@@ -65,4 +65,5 @@ function reiniciarJogo() {
     tentativas = 1;
     exibirMensagemInicial();
     document.getElementById('reiniciar').setAttribute('disabled', true);
+
 }
